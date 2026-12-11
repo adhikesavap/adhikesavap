@@ -13,7 +13,7 @@ My work for clients lives in private repositories, so this profile holds the pro
 
 **Featured project**
 
-**[PoExpedite](https://github.com/adhikesavap/PoExpedite)** is an ASP.NET Core 8 MVC app for tracking overdue purchase orders.
+**PoExpedite** (private for now while it's under review) is an ASP.NET Core 8 MVC app for tracking overdue purchase orders.
 - Role-based access with cookie auth.
 - CSV import that validates every row and saves in one transaction.
 - Optimistic concurrency so two buyers can't overwrite each other.
