@@ -4,16 +4,17 @@
 
 My work for clients lives in private repositories, so this profile holds the projects I build on my own time.
 
-**Stack I use day to day**
+**Stack I work with**
 
 - **Backend:** C#, ASP.NET Core (MVC and Web API), Entity Framework Core, Dapper, ADO.NET
 - **Database:** SQL Server: stored procedures, indexing, query tuning
-- **Front end:** Angular, jQuery, Bootstrap, HTML, CSS
+- **Front end:** Angular, React, TypeScript, jQuery, Bootstrap, HTML, CSS
+- **Cloud and containers:** Azure (App Service, Functions, Service Bus, Blob Storage), Docker
 - **Testing and tools:** xUnit, Git, Azure DevOps, Visual Studio
 
 **Featured project**
 
-**[OnlineStore](https://github.com/adhikesavap/OnlineStore)** is a full-stack online shop: an ASP.NET Core Web API on .NET 10 with Entity Framework Core, an Angular 22 website and a SQL Server database. It started as an older .NET 7 API and a separate Angular 19 cart, and is now one app.
+**[OnlineStore](https://github.com/adhikesavap/OnlineStore)** is a full-stack online shop: an ASP.NET Core Web API on .NET 10 with Entity Framework Core, an Angular 22 website and a SQL Server database. I turned an older .NET 7 API and a separate Angular 19 cart into this one app.
 - Customers search for products, fill a cart, order and see their past orders. Admins manage the products.
 - An order and its stock change are one SQL Server transaction, so two customers can't both buy the last item.
 - If a price changed while someone was shopping, the order is refused and the new price is shown.
@@ -34,6 +35,6 @@ Its README explains how each part works and what is left out.
 
 - **Small commits, one change each.** I write tests for the rules that matter.
 - **I measure before I fix.** That means profiling, execution plans and HAR files rather than guesses.
-- **I use AI coding assistants** for boilerplate, reviews and exploring options. The design, the debugging and the final call are mine, and I'm happy to walk through any line of code here.
+- **Ask me about any of it.** I'm happy to walk through any line of code here.
 
 [LinkedIn](https://www.linkedin.com/in/adhikesava)
